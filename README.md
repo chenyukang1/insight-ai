@@ -144,6 +144,18 @@ docker-compose up -d
 python -m pytest
 ```
 
+#### 测试本地服务 (默认)
+python test/test_api.py
+
+#### 指定自定义 URL
+python test/test_api.py --url http://your-server:8000
+
+#### 保存结果到文件
+python test/test_api.py --output test_results.json
+
+#### 静默模式 (只输出最终结果)
+python test/test_api.py --quiet
+
 ### 代码格式化
 
 ```bash

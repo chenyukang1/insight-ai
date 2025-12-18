@@ -1,6 +1,6 @@
 from pydantic import BaseModel, Field
 
-class QuestionRequest(BaseModel):
+class ChatRequest(BaseModel):
     """
     定义问答 API 的输入请求体结构
     """
@@ -11,7 +11,7 @@ class QuestionRequest(BaseModel):
         description="用户想要提问的问题。"
     )
 
-class AnswerResponse(BaseModel):
+class ChatResponse(BaseModel):
     """
     定义问答 API 的输出响应体结构
     """
